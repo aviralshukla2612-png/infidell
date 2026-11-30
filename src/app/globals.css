@@ -1221,5 +1221,16 @@ html.light button[aria-label*="close"]:hover {
   color: #0F172A !important;
 }
 
+/* Floating WhatsApp & LinkedIn Action Buttons: Guaranteed 100% Crisp White Icon */
+aside[aria-label="Quick Connect Channels"] a svg,
+aside[aria-label="Quick Connect Channels"] a svg path,
+html.light aside[aria-label="Quick Connect Channels"] a svg,
+html.light aside[aria-label="Quick Connect Channels"] a svg path {
+  fill: #FFFFFF !important;
+  color: #FFFFFF !important;
+  -webkit-text-fill-color: #FFFFFF !important;
+}
+
+
 
 

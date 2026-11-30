@@ -1222,8 +1222,12 @@ html.light button[aria-label*="close"]:hover {
 }
 
 /* Floating WhatsApp & LinkedIn Action Buttons: Guaranteed 100% Crisp White Icon */
+aside[aria-label="Quick Connect Channels"] button svg,
+aside[aria-label="Quick Connect Channels"] button svg path,
 aside[aria-label="Quick Connect Channels"] a svg,
 aside[aria-label="Quick Connect Channels"] a svg path,
+html.light aside[aria-label="Quick Connect Channels"] button svg,
+html.light aside[aria-label="Quick Connect Channels"] button svg path,
 html.light aside[aria-label="Quick Connect Channels"] a svg,
 html.light aside[aria-label="Quick Connect Channels"] a svg path {
   fill: #FFFFFF !important;

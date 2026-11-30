@@ -178,13 +178,26 @@ export default async function InsightDetailPage({
               Connect with the Infidell advisory team for confidential executive placement or technical search mandates.
             </p>
           </div>
-          <Link
-            href={`/${locale}#contact`}
-            className="inline-flex items-center gap-2 px-6 py-3.5 rounded-full bg-gradient-to-r from-[#087FCB] to-[#00BFCB] text-white text-xs sm:text-sm font-bold shadow-md hover:opacity-95 transition-all shrink-0 cursor-pointer"
-          >
-            <span>Let&apos;s Connect</span>
-            <ArrowUpRight className="w-4 h-4" />
-          </Link>
+          <div className="flex flex-col sm:flex-row items-center gap-3 shrink-0">
+            <Link
+              href={`/${locale}#contact`}
+              className="inline-flex items-center gap-2 px-6 py-3.5 rounded-full bg-gradient-to-r from-[#087FCB] to-[#00BFCB] text-white text-xs sm:text-sm font-bold shadow-md hover:opacity-95 transition-all shrink-0 cursor-pointer"
+            >
+              <span>Let&apos;s Connect</span>
+              <ArrowUpRight className="w-4 h-4" />
+            </Link>
+            <a
+              href="https://www.linkedin.com/company/infidell-technology/home/"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Follow Infidell on LinkedIn"
+              className="inline-flex items-center justify-center w-11 h-11 rounded-full bg-white/10 hover:bg-[#0A66C2] text-white border border-white/20 transition-all cursor-pointer"
+            >
+              <svg className="w-4 h-4 fill-current" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M4.98 3.5c0 1.381-1.11 2.5-2.48 2.5s-2.48-1.119-2.48-2.5c0-1.38 1.11-2.5 2.48-2.5s2.48 1.12 2.48 2.5zm.02 4.5h-5v16h5v-16zm7.982 0h-4.968v16h4.969v-8.399c0-4.67 6.029-5.052 6.029 0v8.399h4.988v-10.131c0-7.88-8.922-7.593-11.018-3.714v-2.155z" />
+              </svg>
+            </a>
+          </div>
         </div>
 
         {/* Related Publications Grid */}

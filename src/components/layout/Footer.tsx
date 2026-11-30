@@ -141,7 +141,7 @@ export function Footer() {
           {/* Right Column: Social Links */}
           <div className="flex flex-col items-start md:items-end space-y-4 pt-2">
             <a
-              href="https://linkedin.com"
+              href="https://www.linkedin.com/company/infidell-technology/home/"
               target="_blank"
               rel="noopener noreferrer"
               aria-label="Visit Infidell on LinkedIn"
@@ -161,7 +161,7 @@ export function Footer() {
               <ArrowUpRight className="w-5 h-5 text-white/40 group-hover:text-[#00E5F0] transition-colors" />
             </a>
             <a
-              href="https://instagram.com"
+              href="https://www.instagram.com/infidelltechnologyllc/"
               target="_blank"
               rel="noopener noreferrer"
               aria-label="Visit Infidell on Instagram"

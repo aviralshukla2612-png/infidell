@@ -9,6 +9,7 @@ import { SmoothScrollProvider } from '@/components/providers/SmoothScrollProvide
 import { Navbar } from '@/components/layout/Navbar';
 import { Footer } from '@/components/layout/Footer';
 import { WhatsAppButton } from '@/components/ui/WhatsAppButton';
+import { EVerifyBadge } from '@/components/ui/EVerifyBadge';
 import '@/app/globals.css';
 
 export const viewport: Viewport = {
@@ -179,6 +180,7 @@ export default async function LocaleLayout({
                 {children}
               </main>
               <Footer />
+              <EVerifyBadge />
               <WhatsAppButton />
             </SmoothScrollProvider>
           </ThemeProvider>

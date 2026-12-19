@@ -1235,6 +1235,12 @@ html.light aside[aria-label="Quick Connect Channels"] a svg path {
   -webkit-text-fill-color: #FFFFFF !important;
 }
 
+/* Floating E-Verify Badge: Preserve crisp white card in both Dark and Light modes */
+.everify-card,
+html.light .everify-card {
+  background-color: #FFFFFF !important;
+}
+
 
 
 

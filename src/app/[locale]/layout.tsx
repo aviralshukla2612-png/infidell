@@ -163,7 +163,8 @@ export default async function LocaleLayout({
                   addressCountry: 'IN'
                 }
               ],
-              telephone: '+1-800-518-4902',
+              telephone: '+1-307-300-7270',
+              email: 'info@infidelltechnology.com',
               areaServed: ['US', 'CA', 'GB', 'Global'],
               serviceType: [
                 'Executive Search',

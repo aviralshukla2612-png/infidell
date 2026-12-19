@@ -300,10 +300,10 @@ export function ContactSection() {
                     Phone
                   </div>
                   <a
-                    href="tel:+18005184902"
+                    href="tel:+13073007270"
                     className="contact-value text-sm sm:text-base font-bold text-[#102B50] dark:text-white hover:text-[#087FCB] dark:hover:text-[#00D5DF] transition-colors"
                   >
-                    +1 (800) 518-4902
+                    +1 (307) 300-7270
                   </a>
                   <span className="contact-subtext text-xs text-slate-500 dark:text-neutral-400 block mt-0.5">
                     Mon – Fri, 9:00 AM – 6:00 PM EST
@@ -323,10 +323,10 @@ export function ContactSection() {
                     Email
                   </div>
                   <a
-                    href="mailto:contact@infidelltech.com"
+                    href="mailto:info@infidelltechnology.com"
                     className="contact-value text-sm sm:text-base font-bold text-[#102B50] dark:text-white hover:text-[#0284C7] dark:hover:text-[#38BDF8] transition-colors"
                   >
-                    contact@infidelltech.com
+                    info@infidelltechnology.com
                   </a>
                   <span className="contact-subtext text-xs text-slate-500 dark:text-neutral-400 block mt-0.5">
                     Executive talent &amp; client inquiries

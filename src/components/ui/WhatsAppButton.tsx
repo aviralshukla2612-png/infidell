@@ -9,7 +9,7 @@ interface WhatsAppButtonProps {
 }
 
 export function WhatsAppButton({
-  phoneNumber = '919825012345',
+  phoneNumber = '13073007270',
   defaultMessage = 'Hello Infidell Team, I would like to inquire about your recruitment and career services.',
   linkedInUrl = 'https://www.linkedin.com/company/infidell-technology/home/'
 }: WhatsAppButtonProps) {

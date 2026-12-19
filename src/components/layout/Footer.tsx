@@ -122,14 +122,14 @@ export function Footer() {
             {/* Action Buttons matching Emperor Nexus */}
             <div className="flex flex-wrap items-center gap-4 pt-1">
               <a
-                href="mailto:contact@infidelltech.com?subject=Inquiry%20-%20Infidell%20Technology"
+                href="mailto:info@infidelltechnology.com?subject=Inquiry%20-%20Infidell%20Technology"
                 className="footer-cta-pill group inline-flex items-center gap-4 px-6 sm:px-7 py-3 sm:py-3.5 rounded-full border border-white/30 text-xs sm:text-sm font-semibold uppercase tracking-widest text-white hover:border-[#00E5F0] hover:bg-white hover:text-black transition-all duration-300"
               >
                 <span className="footer-cta-label">Get in Touch</span>
                 <span className="footer-cta-arrow transition-transform duration-300 group-hover:translate-x-1">→</span>
               </a>
               <a
-                href="mailto:contact@infidelltech.com?subject=Resume%20Submission"
+                href="mailto:info@infidelltechnology.com?subject=Resume%20Submission"
                 className="footer-cta-pill group inline-flex items-center gap-4 px-6 sm:px-7 py-3 sm:py-3.5 rounded-full border border-white/30 text-xs sm:text-sm font-semibold uppercase tracking-widest text-white hover:border-[#00E5F0] hover:bg-white hover:text-black transition-all duration-300"
               >
                 <span className="footer-cta-label">Drop us an email</span>

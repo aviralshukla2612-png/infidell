@@ -9,7 +9,7 @@ export function EVerifyBadge() {
   return (
     <aside
       aria-label="E-Verify Employer Participation"
-      className="everify-widget fixed left-0 top-20 sm:top-24 z-40 select-none"
+      className="everify-widget fixed left-0 top-1/2 -translate-y-1/2 z-40 select-none"
     >
       {/* Pinned Upper-Left E-Verify Card */}
       <button
@@ -64,12 +64,12 @@ export function EVerifyBadge() {
         </div>
       </button>
 
-      {/* Expanded Compliance Info Popover (Opens Downward) */}
+      {/* Expanded Compliance Info Popover (Opens to the Right without shifting badge) */}
       {showInfo && (
         <div
           role="dialog"
           aria-label="E-Verify Employment Verification Details"
-          className="everify-popover mt-2.5 ml-3 w-72 sm:w-80 rounded-2xl bg-[#070D10]/95 backdrop-blur-md border border-[#203536] shadow-[0_14px_40px_rgba(0,0,0,0.4)] overflow-hidden animate-fadeIn"
+          className="everify-popover absolute left-full top-1/2 -translate-y-1/2 ml-3 w-72 sm:w-80 rounded-2xl bg-[#070D10]/95 backdrop-blur-md border border-[#203536] shadow-[0_14px_40px_rgba(0,0,0,0.4)] overflow-hidden animate-fadeIn"
         >
           {/* Top Infidell Gradient Bar */}
           <div className="h-[3.5px] w-full bg-gradient-to-r from-[#102B50] via-[#087FCB] to-[#00D5DF]" />

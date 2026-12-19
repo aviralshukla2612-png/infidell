@@ -29,7 +29,7 @@ export function WhatsAppButton({
   return (
     <aside
       aria-label="Quick Connect Channels"
-      className="fixed bottom-6 right-5 sm:bottom-8 sm:right-8 z-50 flex flex-col items-end gap-3 select-none"
+      className="fixed bottom-[118px] right-5 sm:bottom-[132px] sm:right-8 z-50 flex flex-col items-end gap-3 select-none"
     >
       {/* 1. WhatsApp Floating Action Button */}
       <div className="relative flex items-center">

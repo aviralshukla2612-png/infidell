@@ -9,7 +9,7 @@ export function EVerifyBadge() {
   return (
     <aside
       aria-label="E-Verify Employer Participation"
-      className="everify-widget fixed right-0 bottom-6 sm:bottom-8 z-40 select-none"
+      className="everify-widget fixed right-0 bottom-[148px] sm:bottom-[174px] z-40 select-none"
     >
       {/* Expanded Compliance Info Popover (Opens Upward on Bottom-Right) */}
       {showInfo && (

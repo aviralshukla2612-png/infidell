@@ -146,10 +146,10 @@ export default async function LocaleLayout({
               description: 'Premier executive tech recruitment, engineering talent placement, and enterprise staffing solutions across the United States and global markets.',
               address: {
                 '@type': 'PostalAddress',
-                streetAddress: '100 Montgomery St, Suite 1800',
-                addressLocality: 'San Francisco',
-                addressRegion: 'CA',
-                postalCode: '94104',
+                streetAddress: '30 N Gould St, STE R',
+                addressLocality: 'Sheridan',
+                addressRegion: 'WY',
+                postalCode: '82801',
                 addressCountry: 'US'
               },
               telephone: '+1-800-518-4902',

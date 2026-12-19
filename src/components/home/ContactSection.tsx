@@ -346,7 +346,7 @@ export function ContactSection() {
                     Corporate Office
                   </div>
                   <div className="contact-value text-xs sm:text-sm font-medium text-[#102B50] dark:text-white leading-relaxed">
-                    Infidell Technology, US Headquarters: 100 Montgomery St, Suite 1800, San Francisco, CA 94104, USA
+                    Infidell Technology, US Headquarters: 30 N Gould St, STE R, Sheridan, WY 82801, USA
                   </div>
                 </div>
               </div>

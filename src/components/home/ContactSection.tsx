@@ -334,7 +334,7 @@ export function ContactSection() {
                 </div>
               </div>
 
-              {/* Office */}
+              {/* US Office */}
               <div
                 className="contact-card flex items-start gap-4 p-4 sm:p-5 rounded-2xl bg-white dark:bg-[#070D10] border border-slate-200 dark:border-[#203536] shadow-[0_4px_20px_rgba(16,43,80,0.05)] dark:shadow-none hover:border-[#7C3AED]/40 dark:hover:border-[#A78BFA]/50 transition-all duration-300 group"
               >
@@ -343,10 +343,27 @@ export function ContactSection() {
                 </div>
                 <div>
                   <div className="contact-subtext text-xs font-mono text-slate-500 dark:text-neutral-400 font-semibold uppercase tracking-wider mb-0.5">
-                    Corporate Office
+                    Corporate Office (USA)
                   </div>
                   <div className="contact-value text-xs sm:text-sm font-medium text-[#102B50] dark:text-white leading-relaxed">
                     30 N Gould St, STE R, Sheridan, WY 82801, USA
+                  </div>
+                </div>
+              </div>
+
+              {/* India Office */}
+              <div
+                className="contact-card flex items-start gap-4 p-4 sm:p-5 rounded-2xl bg-white dark:bg-[#070D10] border border-slate-200 dark:border-[#203536] shadow-[0_4px_20px_rgba(16,43,80,0.05)] dark:shadow-none hover:border-[#087FCB]/40 dark:hover:border-[#00D5DF]/50 transition-all duration-300 group"
+              >
+                <div className="w-11 h-11 rounded-xl bg-[#087FCB]/10 dark:bg-[#00D5DF]/10 border border-[#087FCB]/20 dark:border-[#00D5DF]/30 flex items-center justify-center text-[#087FCB] dark:text-[#00D5DF] shrink-0 group-hover:scale-105 transition-transform">
+                  <MapPin className="w-5 h-5" />
+                </div>
+                <div>
+                  <div className="contact-subtext text-xs font-mono text-slate-500 dark:text-neutral-400 font-semibold uppercase tracking-wider mb-0.5">
+                    India Office
+                  </div>
+                  <div className="contact-value text-xs sm:text-sm font-medium text-[#102B50] dark:text-white leading-relaxed">
+                    1892/1 NATVERBHAI VAKIL, NI CHALI OPP NAGARI MILLS, Rajpur Gomtipur, Gomtipur, Ahmadabad City, Ahmedabad-380021, Gujarat, India
                   </div>
                 </div>
               </div>

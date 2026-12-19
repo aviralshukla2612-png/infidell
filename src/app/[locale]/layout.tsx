@@ -145,14 +145,24 @@ export default async function LocaleLayout({
               url: 'https://infidelltech.com',
               logo: 'https://infidelltech.com/infidell-infinity-icon.png',
               description: 'Premier executive tech recruitment, engineering talent placement, and enterprise staffing solutions across the United States and global markets.',
-              address: {
-                '@type': 'PostalAddress',
-                streetAddress: '30 N Gould St, STE R',
-                addressLocality: 'Sheridan',
-                addressRegion: 'WY',
-                postalCode: '82801',
-                addressCountry: 'US'
-              },
+              address: [
+                {
+                  '@type': 'PostalAddress',
+                  streetAddress: '30 N Gould St, STE R',
+                  addressLocality: 'Sheridan',
+                  addressRegion: 'WY',
+                  postalCode: '82801',
+                  addressCountry: 'US'
+                },
+                {
+                  '@type': 'PostalAddress',
+                  streetAddress: '1892/1 NATVERBHAI VAKIL, NI CHALI OPP NAGARI MILLS, Rajpur Gomtipur, Gomtipur',
+                  addressLocality: 'Ahmedabad',
+                  addressRegion: 'Gujarat',
+                  postalCode: '380021',
+                  addressCountry: 'IN'
+                }
+              ],
               telephone: '+1-800-518-4902',
               areaServed: ['US', 'CA', 'GB', 'Global'],
               serviceType: [

@@ -86,7 +86,7 @@ export default async function InsightDetailPage({
         {/* Back Link with High Contrast in Both Modes */}
         <div className="mb-8">
           <Link
-            href={`/${locale}#insights`}
+            href="/#insights"
             className="inline-flex items-center gap-2.5 px-4 py-2 rounded-full border border-slate-300 dark:border-[#203536] bg-white dark:bg-[#0C1517] text-xs sm:text-sm font-bold text-[#102B50] dark:text-white hover:border-[#087FCB] dark:hover:border-[#00D5DF] hover:text-[#087FCB] dark:hover:text-[#00D5DF] shadow-sm transition-all"
           >
             <ArrowLeft className="w-4 h-4" />
@@ -180,7 +180,7 @@ export default async function InsightDetailPage({
           </div>
           <div className="flex flex-col sm:flex-row items-center gap-3 shrink-0">
             <Link
-              href={`/${locale}#contact`}
+              href="/#contact"
               className="inline-flex items-center gap-2 px-6 py-3.5 rounded-full bg-gradient-to-r from-[#087FCB] to-[#00BFCB] text-white text-xs sm:text-sm font-bold shadow-md hover:opacity-95 transition-all shrink-0 cursor-pointer"
             >
               <span>Let&apos;s Connect</span>
@@ -207,7 +207,7 @@ export default async function InsightDetailPage({
               More Insights &amp; Publications
             </h3>
             <Link
-              href={`/${locale}#insights`}
+              href="/#insights"
               className="text-xs sm:text-sm font-bold text-[#087FCB] dark:text-[#00D5DF] hover:underline flex items-center gap-1"
             >
               <span>View All</span>
@@ -219,7 +219,7 @@ export default async function InsightDetailPage({
             {relatedArticles.map((rel) => (
               <Link
                 key={rel.id}
-                href={`/${locale}/insights/${rel.id}`}
+                href={`/insights/${rel.id}`}
                 className="group flex flex-col justify-between p-5 rounded-2xl bg-white dark:bg-[#0C1517] border border-[#DCE5EF] dark:border-[#203536] hover:border-[#087FCB] dark:hover:border-[#00D5DF] shadow-sm hover:shadow-md transition-all"
               >
                 <div>

@@ -101,7 +101,7 @@ export function InsightsSection() {
 
           {/* Featured Article (Left 7 Cols) - Navigates to dedicated page */}
           <Link
-            href={`/${locale}/insights/${FEATURED_ARTICLE.id}`}
+            href={`/insights/${FEATURED_ARTICLE.id}`}
             className="lg:col-span-7 insight-featured-card rounded-3xl bg-white dark:bg-[#0C1517] border border-[#DCE5EF] dark:border-[#203536] p-6 sm:p-8 flex flex-col justify-between hover:border-[#087FCB]/60 dark:hover:border-[#17BEBB]/60 transition-all duration-300 shadow-[0_4px_25px_rgba(16,43,80,0.06)] hover:shadow-[0_16px_45px_rgba(8,127,203,0.12)] group relative overflow-hidden cursor-pointer"
           >
             <div>
@@ -160,7 +160,7 @@ export function InsightsSection() {
             {SUPPORTING_ARTICLES.map((article) => (
               <Link
                 key={article.id}
-                href={`/${locale}/insights/${article.id}`}
+                href={`/insights/${article.id}`}
                 className="insight-supporting-row p-4 sm:p-5 rounded-2xl bg-white dark:bg-[#0C1517] border border-[#DCE5EF] dark:border-[#203536] hover:border-[#087FCB]/60 dark:hover:border-[#00D5DF]/60 transition-all duration-300 shadow-[0_4px_20px_rgba(16,43,80,0.05)] hover:shadow-[0_12px_35px_rgba(8,127,203,0.10)] group flex flex-col sm:flex-row gap-4 items-stretch cursor-pointer"
               >
                 {/* Banner Thumbnail (Displays existing banner) */}

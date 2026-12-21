@@ -65,7 +65,7 @@ export async function generateMetadata({
     openGraph: {
       title: titles[locale] || titles.en,
       description: descriptions[locale] || descriptions.en,
-      url: `https://infidelltech.com/${locale}`,
+      url: 'https://infidelltechnology.com',
       siteName: 'INFIDELL TECHNOLOGY',
       images: [
         {
@@ -79,9 +79,9 @@ export async function generateMetadata({
       type: 'website'
     },
     alternates: {
-      canonical: `/${locale}`,
+      canonical: '/',
       languages: {
-        en: '/en'
+        en: '/'
       }
     },
     icons: {

@@ -265,7 +265,7 @@ export function Navbar() {
                   <span>LinkedIn</span>
                 </a>
                 <a
-                  href="https://www.instagram.com/infidelltechnologyllc/"
+                  href="https://www.instagram.com/infidell_technology_llc?hvrq=aGNkaDBrdTRweDhh"
                   target="_blank"
                   rel="noopener noreferrer"
                   aria-label="Infidell on Instagram"

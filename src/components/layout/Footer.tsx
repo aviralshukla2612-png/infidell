@@ -161,7 +161,7 @@ export function Footer() {
               <ArrowUpRight className="w-5 h-5 text-white/40 group-hover:text-[#00E5F0] transition-colors" />
             </a>
             <a
-              href="https://www.instagram.com/infidelltechnologyllc/"
+              href="https://www.instagram.com/infidell_technology_llc?hvrq=aGNkaDBrdTRweDhh"
               target="_blank"
               rel="noopener noreferrer"
               aria-label="Visit Infidell on Instagram"

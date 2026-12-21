@@ -101,9 +101,9 @@ echo " Local  (http://127.0.0.1:${PORT}/) -> HTTP ${LOCAL_CODE}"
 echo " Public (https://${DOMAIN}/)        -> HTTP ${PUBLIC_CODE}"
 pm2 status "${APP_NAME}"
 echo "=========================================="
-if [ "${LOCAL_CODE}" = "200" ]; then
+if [ "${LOCAL_CODE}" = "200" ] && { [ "${PUBLIC_CODE}" = "200" ] || [ "${PUBLIC_CODE}" = "000" ]; }; then
   echo " Deployment completed successfully!"
 else
-  echo " Warning: Local check returned HTTP ${LOCAL_CODE}. Check: pm2 logs ${APP_NAME}"
+  echo " Warning: Health check failed (local=${LOCAL_CODE}, public=${PUBLIC_CODE}). Check: pm2 logs ${APP_NAME}"
   exit 1
 fi

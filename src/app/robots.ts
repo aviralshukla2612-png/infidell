@@ -7,7 +7,7 @@ export default function robots(): MetadataRoute.Robots {
       allow: '/',
       disallow: ['/api/']
     },
-    sitemap: 'https://infidelltech.com/sitemap.xml'
+    sitemap: 'https://infidelltechnology.com/sitemap.xml'
   };
 }
 

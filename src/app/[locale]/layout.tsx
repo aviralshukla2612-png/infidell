@@ -61,7 +61,7 @@ export async function generateMetadata({
       'Global workforce solutions',
       'Direct hire recruitment USA'
     ],
-    metadataBase: new URL('https://infidelltech.com'),
+    metadataBase: new URL('https://infidelltechnology.com'),
     openGraph: {
       title: titles[locale] || titles.en,
       description: descriptions[locale] || descriptions.en,
@@ -142,8 +142,8 @@ export default async function LocaleLayout({
               '@context': 'https://schema.org',
               '@type': 'EmploymentAgency',
               name: 'INFIDELL TECHNOLOGY',
-              url: 'https://infidelltech.com',
-              logo: 'https://infidelltech.com/infidell-infinity-icon.png',
+              url: 'https://infidelltechnology.com',
+              logo: 'https://infidelltechnology.com/infidell-infinity-icon.png',
               description: 'Premier executive tech recruitment, engineering talent placement, and enterprise staffing solutions across the United States and global markets.',
               address: [
                 {

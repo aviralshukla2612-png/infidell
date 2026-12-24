@@ -84,6 +84,9 @@ export async function generateMetadata({
         en: '/'
       }
     },
+    verification: {
+      google: 'GdCj1ebooD7ge6YotLbWDEGKrVLjnnZldTD1lkc5R3E'
+    },
     icons: {
       icon: [
         { url: '/infidell-infinity-icon.png', sizes: 'any' },
